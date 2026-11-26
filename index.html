@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Nouka Coffee Christmas Edition gift sets from Temanggung, Central Java. Order on WhatsApp.">
+<style>html{color-scheme:light}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Nouka Christmas Bundles</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap">
+<style>
+/* Layout: Nouka navy hero with hanging baubles and Bing & Roro in Santa hats; then one gift "set" per package: a paper-pine diorama (snow-tipped trees, glossy green floor) with the real products in front, name, contents and a red price tag. Deliberately one festive look in every theme. */
+:root{
+  --navy:#1d2a5e; --navy-deep:#141d45; --cream:#f7f3ed; --paper:#fffdf9; --ink:#1d2a5e; --text:#2a2f45; --muted:#646a82;
+  --red:#cf4a52; --red-deep:#a83a42; --gold:#c9a24a; --pine:#4f8a5f; --pine-deep:#3d6f4c; --pine-light:#7fb38a; --red-soft:#f8e3e2; --pine-soft:#e3efe4; --snow:#fbfaf6;
+  --kraft:#c79b6a; --line:#e6dfd2;
+  --display:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --body:"Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--cream);color:var(--text);font-family:var(--body);font-size:15px;line-height:1.55}
+.inner{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 90% at 50% 0%,#2a3a7a 0%,var(--navy) 55%,var(--navy-deep) 100%);color:var(--cream);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 120px);padding-bottom:0;overflow:hidden}
+.baubles{position:absolute;inset:0 0 auto 0;height:140px;pointer-events:none}
+.baubles svg{width:100%;height:100%;display:block}
+.snow{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20px 30px,#fff8 50%,transparent 51%),radial-gradient(1.5px 1.5px at 80px 120px,#fff6 50%,transparent 51%),radial-gradient(2px 2px at 150px 60px,#fff7 50%,transparent 51%),radial-gradient(1px 1px at 200px 170px,#fff8 50%,transparent 51%);background-size:230px 220px}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end}
+@media (max-width:760px){.hero-grid{grid-template-columns:1fr}}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.brand .pill{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 10px;border-radius:999px}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:.98;margin:16px 0 14px;text-wrap:balance}
+.hero h1 em{color:#ff8a93;font-style:italic}
+.hero p{margin:0 0 28px;max-width:52ch;opacity:.88}
+.mascots{display:flex;justify-content:center;align-items:flex-end;gap:4px;padding-bottom:0}
+.mascot{position:relative;width:min(46%,210px);filter:drop-shadow(0 10px 12px rgba(0,0,0,.3))}
+.mascot img{width:100%;height:auto;display:block}
+.mascot .hat{position:absolute;inset:0}
+.mascot.roro{transform:translateY(6px)}
+.flakes{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.flake{position:absolute;top:-24px;color:#fff;opacity:.9;text-shadow:0 0 3px rgba(29,42,94,.35);user-select:none;line-height:1}
+.hero-hills{display:block;width:100%;height:60px;margin-top:-6px}
+
+/* intro */
+.intro{padding-block:36px 8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;align-items:baseline}
+.intro h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,4vw,38px);color:var(--ink);margin:0}
+.intro p{margin:0;color:var(--muted);max-width:56ch}
+
+/* sets */
+.sets{display:flex;flex-direction:column;gap:22px;padding-block:20px 40px}
+.set{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--paper);border-radius:18px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(29,42,94,.35)}
+@media (max-width:820px){.set{grid-template-columns:1fr}}
+.num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--red-soft);color:var(--red);font-weight:700;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-block:28px 0}
+@media (max-width:640px){.steps{grid-template-columns:1fr}}
+.step{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border-radius:14px;padding:14px 16px;box-shadow:0 1px 0 var(--line)}
+.step b{display:block;color:var(--ink);font-size:15px}
+.step span{font-size:13px;color:var(--muted)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding-top:14px}
+.jump a{display:inline-flex;gap:8px;align-items:baseline;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600}
+.jump a span{color:var(--red);font-weight:600;font-variant-numeric:tabular-nums}
+.jump a:hover{border-color:var(--red)}
+.jump a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.buy{margin-top:auto;display:flex;flex-direction:column;gap:12px;padding-top:14px;border-top:1px dashed var(--line)}
+.scene{position:relative;min-height:340px;background:linear-gradient(#f4efe7,#ece4d8 62%,transparent 62%);overflow:hidden}
+.scene .trees{position:absolute;inset:0;width:100%;height:100%}
+.floor{position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(180deg,#6d9f76 0%,#55875f 100%)}
+.floor::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.18),transparent 40%)}
+.stage{position:absolute;left:0;right:0;bottom:16%;display:flex;justify-content:center;align-items:flex-end;gap:10px;padding-inline:16px}
+.pair{display:flex;align-items:flex-end;flex:none;width:clamp(104px,25%,180px)}
+.prod-pouch{width:56%;height:auto;display:block;filter:drop-shadow(0 10px 12px rgba(0,0,0,.3)) drop-shadow(0 2px 2px rgba(0,0,0,.18))}
+.pair .prod-pouch + .prod-pouch{margin-left:-12%;transform:translateY(4px)}
+.fan{display:flex;align-items:flex-end}
+.fan img{width:clamp(42px,9vw,72px);height:auto;margin-left:-14px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))}
+.fan img:nth-child(odd){transform:rotate(-3deg)}
+.fan img:nth-child(even){transform:rotate(2deg) translateY(-3px)}
+.duo{position:relative;display:flex;align-items:flex-end;flex:none}
+.duo .svgprod + .svgprod{margin-left:-26px;transform:rotate(-6deg);transform-origin:bottom left}
+.fan img:first-child{margin-left:0}
+.fan img{margin-left:-26px}
+.fan img:first-child{margin-left:0}
+.fan.many{flex-wrap:wrap;width:calc(5 * clamp(36px,7vw,56px) - 4 * 22px);flex:none}
+.fan.many img{width:clamp(36px,7vw,56px);margin-left:-22px}
+.fan.many img:nth-child(5n+1){margin-left:0}
+.fan.many img:nth-child(n+6){margin-top:-62%}
+.fan.many img:nth-child(-n+5){filter:drop-shadow(0 4px 6px rgba(0,0,0,.2)) brightness(.96)}
+.svgprod{display:block;height:auto;flex:none;filter:drop-shadow(0 8px 10px rgba(0,0,0,.25))}
+.stage svg[width="150"]{width:clamp(64px,15%,130px)}
+.stage{gap:8px}
+.stage svg[width="74"]{width:clamp(58px,14%,112px)}
+.stage svg[width="70"]{width:clamp(50px,11%,86px)}
+.stage > svg:not([width="150"]):not([width="74"]):not([width="70"]){width:clamp(110px,28%,190px)}
+.ribbon{position:absolute;top:16px;left:16px;background:var(--red);color:#fff;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px;box-shadow:0 4px 10px rgba(143,22,34,.35)}
+.mini{position:absolute;right:12px;top:10px;width:70px;height:auto;filter:drop-shadow(0 4px 6px rgba(0,0,0,.2))}
+
+.info{padding:28px 28px 26px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.info h3{font-family:var(--display);font-weight:400;font-size:clamp(28px,3.2vw,36px);line-height:1;color:var(--ink);margin:0;text-wrap:balance}
+.tagline{margin:0;color:var(--muted);font-style:italic}
+ul.contents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+ul.contents li{display:flex;gap:10px;align-items:baseline}
+ul.contents li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 3px var(--red-soft);transform:translateY(-1px)}
+ul.contents b{color:var(--ink);font-weight:600}
+.choose{display:flex;flex-direction:column;gap:4px}
+.choose label{font-size:13px;font-weight:600;color:var(--ink)}
+.choose select{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--text);max-width:100%}
+.choose select:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+.choose span{font-size:12px;color:var(--muted)}
+.price{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tag{position:relative;display:inline-flex;align-items:center;background:var(--red);color:#fff;font-weight:700;font-size:22px;letter-spacing:-.01em;padding:8px 18px 8px 30px;border-radius:6px 10px 10px 6px;font-variant-numeric:tabular-nums;clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%)}
+.tag::before{content:"";position:absolute;left:12px;top:50%;width:7px;height:7px;border-radius:50%;background:var(--paper);transform:translateY(-50%)}
+.price small{color:var(--muted);font-size:12px}
+.wa{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:#3f9a63;color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:10px 16px;border-radius:999px;box-shadow:0 6px 14px -6px rgba(31,143,78,.6)}
+.wa:hover{background:#358554}
+.wa:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.wa svg{flex:none}
+.order{padding-block:8px 40px}
+.order-card{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;background:var(--navy);color:var(--cream);border-radius:18px;padding:30px;position:relative;overflow:hidden}
+@media (max-width:760px){.order-card{grid-template-columns:1fr}}
+.order-card h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,4vw,38px);margin:0 0 8px;color:var(--cream)}
+.order-card p{margin:0 0 14px;opacity:.88}
+.order-card ol{margin:0 0 18px;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.template{background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.3);border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.6;margin-bottom:16px;white-space:pre-line}
+.phone{font-variant-numeric:tabular-nums;user-select:all;font-weight:600}
+.ig{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;color:var(--ink);border-radius:14px;padding:14px;align-self:center;justify-self:center;width:min(100%,190px);border-top:5px solid var(--red)}
+.ig img{width:100%;max-width:130px;height:auto;display:block;image-rendering:auto}
+.ig a{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink);text-decoration:none;font-size:14px}
+.ig a:hover{text-decoration:underline}
+.ig small{color:var(--muted);font-size:12px}
+
+.roots{padding-block:16px 48px}
+.roots-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:center;background:var(--paper);border-radius:18px;padding:32px;box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(29,42,94,.35)}
+@media (max-width:760px){.roots-card{grid-template-columns:1fr;padding:24px}}
+.roots-art{position:relative;border-radius:14px;overflow:hidden;background:linear-gradient(#dfe9dd,#cfe0cc);min-height:240px}
+.roots-art svg{display:block;width:100%;height:100%}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.roots h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.05;color:var(--ink);margin:6px 0 12px;text-wrap:balance}
+.roots p{margin:0 0 12px;max-width:62ch}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:6px}
+.pillar{border-top:3px solid var(--pine);padding-top:10px}
+.pillar b{display:block;color:var(--ink);margin-bottom:2px}
+.pillar span{font-size:13px;color:var(--muted)}
+footer{padding-block:28px 48px;color:var(--muted);font-size:13px;text-align:center}
+footer b{color:var(--ink)}
+@media (prefers-reduced-motion:no-preference){
+  .bauble{transform-origin:top center;animation:sway 5s ease-in-out infinite}
+  .bauble:nth-child(2n){animation-duration:6.5s;animation-delay:-2s}
+  .bauble:nth-child(3n){animation-duration:4.4s;animation-delay:-1s}
+  .mascot .hat{animation:hatsway 3.6s ease-in-out infinite}
+  .mascot.roro .hat{animation-duration:4.2s;animation-delay:-1.4s}
+  .flake{animation:fall linear infinite}
+}
+@keyframes hatsway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@keyframes fall{0%{transform:translate3d(0,-5vh,0) rotate(0)}100%{transform:translate3d(var(--drift,20px),105vh,0) rotate(220deg)}}
+@media (prefers-reduced-motion:reduce){.flakes{display:none}}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+</style>
+</head>
+<body>
+
+
+<div class="flakes" id="flakes" aria-hidden="true"></div>
+<section class="hero">
+  <div class="baubles" id="baubles"></div>
+  <div class="snow"></div>
+  <div class="inner hero-grid">
+    <div>
+      <div class="brand">Nouka <span class="pill">Christmas Edition</span></div>
+      <h1>Say your love with <em>Nouka.</em></h1>
+      <p>Five coffee gifts from Temanggung, Central Java, wrapped for Christmas. For your family, your friends and everyone you love. Bing and Roro pack a surprise mix of drips, you pick the coffee.</p>
+    </div>
+    <div class="mascots">
+      <div class="mascot bing"><img src="img2/bing-body.png" alt="Bing, Nouka's blue mountain mascot, in a Santa hat"><img class="hat" src="img2/bing-hat.png" alt="" style="transform-origin:43.4% 26.1%"></div>
+      <div class="mascot roro"><img src="img2/roro-body.png" alt="Roro, Nouka's green mountain mascot, in a Santa hat"><img class="hat" src="img2/roro-hat.png" alt="" style="transform-origin:53.7% 26.2%"></div>
+    </div>
+  </div>
+  <svg class="hero-hills" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V30Q150 0 300 26T600 22T900 28T1200 18V60z" fill="#f5f1ea"/></svg>
+</section>
+
+<main class="inner">
+  <div class="steps">
+    <div class="step"><span class="num">1</span><div><b>Pick a gift</b><span>Available in a smaller or larger assortment, ranging from envelope sets to a full hamper.</span></div></div>
+    <div class="step"><span class="num">2</span><div><b>Choose your favorite coffee</b><span>Boxed gift sets come with two 100 g coffee pouches of your choice.</span></div></div>
+    <div class="step"><span class="num">3</span><div><b>Order on WhatsApp</b><span>Tap the green button, add your address, send.</span></div></div>
+  </div>
+  <div class="intro">
+    <h2>Pick your gift</h2>
+    <p>Every set comes with a Nouka Christmas gift card and a surprise mix of Nouka drip bags.</p>
+  </div>
+  <nav class="jump" id="jump" aria-label="Jump to a gift"></nav>
+  <div class="sets" id="sets"></div>
+  <section class="order" id="order">
+    <div class="order-card">
+      <div>
+        <h2>Order directly</h2>
+        <p>Chat with us on WhatsApp at <span class="phone">+62 856-4136-9767</span>. Tap <b>Order via WhatsApp</b> on any set and the message is written for you. Just fill in your address.</p>
+        <div class="template">Hi Nouka, I'm interested in ordering the Christmas bundle package: (package choice).
+Please send it to: (your full address)
+Shipping: JNE / J&amp;T (Jabodetabek) or Shopee (outside Jabodetabek)</div>
+        <a class="wa" href="https://wa.me/6285641369767" target="_blank" rel="noopener" id="wa-general">Chat on WhatsApp</a>
+      </div>
+      <div class="ig">
+        <img src="img2/ig-qr.png" alt="Instagram QR code for @noukacoffee">
+        <a href="https://www.instagram.com/noukacoffee/" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f9a937"/><stop offset=".5" stop-color="#e1306c"/><stop offset="1" stop-color="#7b3fe4"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#igg)"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="#fff"/></svg>@noukacoffee</a>
+        <small>Scan to follow us</small>
+      </div>
+    </div>
+  </section>
+  <section class="roots" id="roots">
+    <div class="roots-card">
+      <div class="roots-art" id="roots-art"></div>
+      <div>
+        <div class="eyebrow">A taste of Temanggung</div>
+        <h2>Introducing the coffee landscape of Central Java</h2>
+        <p>Grown on the slopes of Temanggung, Central Java, Nouka's coffee captures the unique character of one of Indonesia's renowned coffee regions. Rich volcanic soil, cool mountain climates, and generations of local expertise come together to create a cup with a distinct sense of place.</p>
+        <p>Inspired by the same mountains that shape Bing and Roro, every coffee gift is an invitation to experience the flavours, culture, and natural beauty of Temanggung.</p>
+        <div class="pillars">
+          <div class="pillar"><b>Local farmers</b><span>Grown and inspired by local farmers, sharing the unique character of Temanggung coffee with more people.</span></div>
+          <div class="pillar"><b>Traceable origin</b><span>Each package carries generations of knowledge, care, and dedication.</span></div>
+          <div class="pillar"><b>Empowering farmers, sustaining the future</b><span>A lasting connection between the land, the farmers, and generations to come.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><b>Nouka Coffee</b> · Central Java, Indonesia · <a href="https://www.instagram.com/noukacoffee/" target="_blank" rel="noopener" style="color:inherit">@noukacoffee</a> · WhatsApp <span class="phone">+62 856-4136-9767</span></footer>
+
+<script>
+const DRIP={monday:"Monday",tuesday:"Tuesday",wednesday:"Wednesday",thursday:"Thursday",friday:"Friday",blind:"Blind Drips"};
+const ROBUSTA={name:"Robusta Natural",img:"robusta",notes:"Dark chocolate · brown sugar · nutty"};
+const POUCH={
+  honey:{name:"Arabica Honey",notes:""},
+  natural:{name:"Arabica Natural",notes:""},
+  fullwash:{name:"Arabica Fullwash",img:"fullwash",notes:"Tangerine · sugarcane · pear"},
+  probiotic:{name:"Arabica Probiotic",img:"probiotic",notes:"Sweet orange · caramel · fresh fruit"},
+  wine:{name:"Arabica Wine",img:"wine",notes:"Ripe tropical fruit · fermented"},
+  mosto:{name:"Arabica Natural Mosto",img:"mosto",notes:"Grape · brown sugar · red apple"},
+  luwak:{name:"Arabica Luwak",img:"luwak",notes:"Floral · sweet"}
+};
+function pouchImg(v,label){
+  if(v.img)return `<img class="prod-pouch" src="img2/pouch-${v.img}.png" alt="${v.name} 100 g pouch">`;
+  const parts=v.name.split(" ");
+  return `<svg class="prod-pouch svgpouch" viewBox="0 0 120 170" role="img" aria-label="${v.name} 100 g pouch"><path d="M10 14h100l-4 150H14z" fill="#e4e6ea" stroke="#c3c7ce" stroke-width="1.5"/><path d="M10 14h100v26H10z" fill="#d3d6dc" stroke="#c3c7ce" stroke-width="1.5"/><path d="M14 30h92" stroke="#b9bdc4" stroke-dasharray="3 3"/><rect x="20" y="62" width="80" height="78" rx="2" fill="#fff"/><path d="M20 62h10v78H20z" fill="#1d2a5e"/><path d="M80 62h20v16z" fill="#1d2a5e"/><text x="64" y="80" text-anchor="middle" font-family="Poppins,sans-serif" font-size="11" font-weight="700" fill="#1d2a5e">Nouka</text><text x="64" y="102" text-anchor="middle" font-family="Poppins,sans-serif" font-size="10" font-weight="700" fill="#8f1622">${parts[0].toUpperCase()}</text><text x="64" y="115" text-anchor="middle" font-family="Poppins,sans-serif" font-size="7.5" fill="#8f1622">${parts.slice(1).join(" ").toUpperCase()}</text></svg>`;
+}
+const WEEK=["monday","tuesday","wednesday","thursday","friday"];
+const SETS=[
+  {id:"a1",name:"Snowdrop Letters",tagline:"Sweet coffee love letters for the people you hold dear.",price:213000,env:5,drips:["blind","tuesday","friday"],
+   contents:["<b>5 kraft gift envelopes</b>, each with 3 assorted Nouka drip bags","<b>1 Christmas gift card</b>"],ribbon:"Share 5"},
+  {id:"a2",name:"Snowdrop Letters Grand",tagline:"More warm hugs in envelopes, for everyone you love.",price:410000,env:10,drips:["thursday","blind","monday"],
+   contents:["<b>10 kraft gift envelopes</b>, each with 3 assorted Nouka drip bags","<b>1 Christmas gift card</b>"],ribbon:"Share 10"},
+  {id:"b",name:"Pine Morning Box",tagline:"A week of cozy mornings, wrapped with care.",price:230000,box:true,drips:["wednesday","blind","tuesday","friday","monday"],pouch:"probiotic",choices:["honey","natural","fullwash","probiotic"],
+   contents:["<b>5 assorted Nouka drip bags</b>, a surprise mix","<b>Two 100 g coffee pouches</b>: a signature Robusta and your choice of Arabica","<b>1 Christmas gift card</b>","Handwoven bamboo box"]},
+  {id:"m",name:"Twin Peaks Box",tagline:"Thoughtful pairing for the one you cherish most.",price:352000,box:true,drips:["tuesday","friday","blind","monday","thursday"],pouch:"fullwash",choices:["honey","natural","fullwash","probiotic","wine"],mug:true,
+   contents:["<b>5 assorted Nouka drip bags</b>, a surprise mix","<b>Two 100 g coffee pouches</b>: a signature Robusta and your choice of Arabica","<b>Japanese rustic ceramic mug</b>, 300 ml","<b>1 Christmas gift card</b>","Large handwoven bamboo box"]},
+  {id:"l",name:"The Summit Hamper",tagline:"Our grandest Christmas hug from Bing & Roro, shared through coffee.",price:452000,box:true,drips:["friday","blind","monday","thursday","tuesday","wednesday","blind","friday","tuesday","monday"],pouch:"luwak",choices:["honey","natural","fullwash","probiotic","wine","mosto","luwak"],mug:true,ribbon:"Best gift",
+   contents:["<b>10 assorted Nouka drip bags</b>, a surprise mix","<b>Two 100 g coffee pouches</b>: a signature Robusta and your choice of Arabica","<b>Japanese rustic ceramic mug</b>, 300 ml","<b>1 Christmas gift card</b>","Large handwoven bamboo box"]}
+];
+let picks={};SETS.forEach(s=>{if(s.pouch)picks[s.id]=s.pouch});
+try{const p=JSON.parse(localStorage.getItem("nouka-xmas-pouch-v3")||"null");if(p)for(const k in p){const st=SETS.find(x=>x.id===k);if(st&&st.choices&&st.choices.includes(p[k]))picks[k]=p[k]}}catch(e){}
+const rp=n=>"Rp"+n.toLocaleString("id-ID");
+const WA_NUMBER="6285641369767";
+const WA_ICON=`<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>`;
+function waText(s){
+  const coffee=s.pouch?` with ${POUCH[picks[s.id]].name} 100 g + signature Robusta 100 g`:"";
+  const name=`${s.name} (${rp(s.price)})${coffee}`;
+  return `Hi Nouka, I'm interested in ordering the Christmas bundle package: ${name}.\n\nPlease send it to: (your full address)\n\nShipping: JNE / J&T (Jabodetabek) or Shopee (outside Jabodetabek)`;
+}
+function waLink(s){return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(waText(s))}`}
+
+// deterministic pseudo-random
+function rng(seed){return()=>{seed=(seed*9301+49297)%233280;return seed/233280}}
+function tree(x,base,h,w,fill){
+  const tiers=3,pts=[];let y=base-h;
+  // layered pine silhouette with snow cap
+  const p=[];p.push(`M${x} ${base-h}`);
+  for(let i=1;i<=tiers;i++){const ty=base-h+h*i/tiers,tw=w*(0.45+0.55*i/tiers)/2;p.push(`L${x+tw} ${ty}`);if(i<tiers)p.push(`L${x+tw*0.45} ${ty}`)}
+  for(let i=tiers;i>=1;i--){const ty=base-h+h*i/tiers,tw=w*(0.45+0.55*i/tiers)/2;if(i<tiers)p.push(`L${x-tw*0.45} ${ty}`);p.push(`L${x-tw} ${ty}`)}
+  p.push("Z");
+  const cw=w*0.16,ch=h*0.14;
+  const snow=`M${x} ${base-h} L${x+cw} ${base-h+ch} Q${x+cw*0.4} ${base-h+ch*0.75} ${x} ${base-h+ch*1.05} Q${x-cw*0.4} ${base-h+ch*0.75} ${x-cw} ${base-h+ch} Z`;
+  return `<path d="${p.join(" ")}" fill="${fill}"/><path d="${snow}" fill="#fbfaf6"/>`;
+}
+function trees(seed){
+  const r=rng(seed);let s="";
+  const back=["#a9cbb0","#bcd8c1"],front=["#7fae89","#6e9f79"];
+  for(let i=0;i<7;i++){const x=40+i*95+r()*40;s+=tree(x,240,140+r()*70,110+r()*40,back[i%2])}
+  for(let i=0;i<6;i++){const x=70+i*115+r()*40;s+=tree(x,250,90+r()*60,90+r()*30,front[i%2])}
+  // paper snowflakes
+  for(let i=0;i<10;i++){s+=`<circle cx="${r()*720}" cy="${r()*150}" r="${1.5+r()*2}" fill="#fff" opacity=".8"/>`}
+  return `<svg class="trees" viewBox="0 0 720 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${s}</svg>`;
+}
+const BOX=`<svg class="svgprod" width="150" height="104" viewBox="0 0 150 104" aria-hidden="true"><defs><pattern id="weave" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#d2a46f"/><path d="M0 5h10M5 0v10" stroke="#b07f4c" stroke-width="2"/><rect x="1" y="1" width="3" height="3" fill="#e4bd8c"/><rect x="6" y="6" width="3" height="3" fill="#e4bd8c"/></pattern></defs><rect x="4" y="20" width="142" height="80" rx="4" fill="url(#weave)" stroke="#8d6237" stroke-width="2"/><rect x="0" y="10" width="150" height="18" rx="3" fill="#c3925c" stroke="#8d6237" stroke-width="2"/><rect x="66" y="10" width="18" height="90" fill="#c4202e"/><rect x="0" y="15" width="150" height="8" fill="#c4202e"/><path d="M75 12c-18-18-34-6-20 4zM75 12c18-18 34-6 20 4z" fill="#c4202e" stroke="#8f1622" stroke-width="2"/><circle cx="75" cy="13" r="5" fill="#8f1622"/></svg>`;
+const MUG=`<svg class="svgprod" width="74" height="66" viewBox="0 0 74 66" aria-hidden="true"><path d="M6 8h48v40a12 12 0 0 1-12 12H18A12 12 0 0 1 6 48z" fill="#f3eee4"/><path d="M6 8h48v22c-8 4-16-3-24 1s-16 3-24-1z" fill="#24262b"/><circle cx="16" cy="18" r="1" fill="#777"/><circle cx="34" cy="14" r="1" fill="#777"/><circle cx="44" cy="22" r="1" fill="#777"/><ellipse cx="30" cy="8" rx="24" ry="4" fill="#3a2418"/><path d="M54 18h6a11 11 0 0 1 0 22h-6" fill="none" stroke="#24262b" stroke-width="6"/></svg>`;
+const CARD=`<svg class="svgprod" width="70" height="50" viewBox="0 0 70 50" aria-hidden="true"><rect x="1" y="1" width="68" height="48" rx="3" fill="#fffdf8" stroke="#e6dfd2"/><rect x="0" y="20" width="70" height="7" fill="#c4202e"/><rect x="40" y="0" width="7" height="50" fill="#c4202e"/><text x="18" y="16" text-anchor="middle" font-family="Poppins,sans-serif" font-size="8" font-weight="700" fill="#1d2a5e">Nouka</text><text x="18" y="42" text-anchor="middle" font-family="DM Serif Display,serif" font-size="7" font-style="italic" fill="#1d2a5e">Merry</text></svg>`;
+function envelopes(n){
+  const show=Math.min(n,5);let g="";
+  for(let i=0;i<show;i++){const x=i*14,y=(show-1-i)*6,rot=(i-2)*4;g+=`<g transform="translate(${x} ${y}) rotate(${rot} 50 34)"><rect x="2" y="2" width="96" height="64" rx="3" fill="#c79b6a" stroke="#a87c4d" stroke-width="1.5"/><path d="M2 4 Q50 50 98 4" fill="#d3aa7b" stroke="#a87c4d" stroke-width="1.5"/><circle cx="50" cy="34" r="8" fill="#c4202e"/><circle cx="50" cy="34" r="4.5" fill="#8f1622"/></g>`}
+  const w=100+(show-1)*14+20,h=70+(show-1)*6+14;
+  return `<svg class="svgprod" width="${w}" height="${h}" viewBox="-10 -6 ${w} ${h}" aria-hidden="true">${g}</svg>`;
+}
+function scene(s,i){
+  const items=[];
+  if(s.box)items.push(BOX);
+  if(s.env)items.push(envelopes(s.env));
+  if(s.pouch)items.push(`<div class="pair">${pouchImg(ROBUSTA)}${pouchImg(POUCH[picks[s.id]])}</div>`);
+  items.push(`<div class="fan${s.drips.length>5?" many":""}">${s.drips.map(d=>`<img src="img2/drip-${d}.png" alt="Nouka drip bag">`).join("")}</div>`);
+  items.push(s.mug?`<div class="duo">${MUG}${CARD}</div>`:CARD);
+  return `<div class="scene">${trees(17+i*31)}<div class="floor"></div>${s.ribbon?`<span class="ribbon">${s.ribbon}</span>`:""}${s.mascot?`<img class="mini" src="img/roro.png" alt="">`:""}<div class="stage">${items.join("")}</div></div>`;
+}
+function render(){
+  document.getElementById("sets").innerHTML=SETS.map((s,i)=>`
+    <article class="set" id="set-${s.id}">
+      ${scene(s,i)}
+      <div class="info">
+        <h3>${s.name}</h3>
+        <p class="tagline">${s.tagline}</p>
+        <ul class="contents">${s.contents.map(c=>`<li><span>${c}</span></li>`).join("")}</ul>
+        ${s.pouch?`<div class="choose"><label for="pick-${s.id}">Choose your favorite Arabica</label><select id="pick-${s.id}" data-set="${s.id}">${s.choices.map(k=>`<option value="${k}"${k===picks[s.id]?" selected":""}>${POUCH[k].name}</option>`).join("")}</select><span>Paired with our signature ${ROBUSTA.name}${POUCH[picks[s.id]].notes?` · ${POUCH[picks[s.id]].notes}`:""}</span></div>`:""}
+        <div class="buy"><div class="price"><span class="tag">${rp(s.price)}</span><small>per set</small></div>
+        <a class="wa" href="${waLink(s)}" target="_blank" rel="noopener">${WA_ICON} Order via WhatsApp</a></div>
+      </div>
+    </article>`).join("");
+  document.getElementById("jump").innerHTML=SETS.map(s=>`<a href="#set-${s.id}">${s.name} <span>${rp(s.price)}</span></a>`).join("");
+  document.querySelectorAll("select[data-set]").forEach(el=>el.addEventListener("change",e=>{picks[e.target.dataset.set]=e.target.value;try{localStorage.setItem("nouka-xmas-pouch-v3",JSON.stringify(picks))}catch(_){}render();document.getElementById("pick-"+e.target.dataset.set).focus()}));
+}
+function baubles(){
+  const cols=["#c4202e","#c9a24a","#fbfaf6","#c4202e","#2f7a45","#c9a24a","#c4202e","#fbfaf6","#c4202e"];
+  let s="";const n=9;
+  for(let i=0;i<n;i++){const x=(i+0.5)*(1200/n),len=30+((i*37)%60),r=14+((i*13)%9),c=cols[i];
+    s+=`<g class="bauble"><line x1="${x}" y1="0" x2="${x}" y2="${len}" stroke="#c9a24a" stroke-width="1.5"/><rect x="${x-5}" y="${len-2}" width="10" height="7" rx="1.5" fill="#c9a24a"/><circle cx="${x}" cy="${len+5+r}" r="${r}" fill="${c}"/><ellipse cx="${x-r*0.35}" cy="${len+5+r*0.6}" rx="${r*0.25}" ry="${r*0.4}" fill="#fff" opacity=".45"/>${c==="#fbfaf6"?`<path d="M${x-r} ${len+5+r} q${r/2} -5 ${r} 0 t${r} 0" stroke="#c4202e" stroke-width="2.5" fill="none"/>`:""}</g>`}
+  // garland
+  s=`<path d="M0 6 Q150 40 300 8 T600 8 T900 8 T1200 6" stroke="#2f7a45" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M0 6 Q150 40 300 8 T600 8 T900 8 T1200 6" stroke="#c4202e" stroke-width="2" stroke-dasharray="2 18" fill="none" stroke-linecap="round"/>`+s;
+  document.getElementById("baubles").innerHTML=`<svg viewBox="0 0 1200 140" preserveAspectRatio="xMidYMin slice" aria-hidden="true">${s}</svg>`;
+}
+function flakes(){
+  const box=document.getElementById("flakes");const glyphs=["❄","❅","❆","•"];let h="";
+  for(let i=0;i<28;i++){const size=8+((i*7)%14),left=(i*37)%100,dur=9+((i*13)%10),delay=-((i*5)%18),drift=((i%5)-2)*25;
+    h+=`<span class="flake" style="left:${left}%;font-size:${size}px;animation-duration:${dur}s;animation-delay:${delay}s;--drift:${drift}px;opacity:${0.5+((i*3)%5)/10}">${glyphs[i%4]}</span>`}
+  box.innerHTML=h;
+}
+function rootsArt(){
+  let s=`<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">`;
+  s+=`<rect width="400" height="260" fill="#e8efe4"/>`;
+  s+=`<path d="M-20 200 L90 70 L140 120 L210 40 L330 170 L420 110 V260 H-20z" fill="#7e9cbf"/>`;
+  s+=`<path d="M190 64 L210 40 L232 66 Q221 60 211 70 Q200 60 190 64z" fill="#fbfaf6"/><path d="M78 84 L90 70 L103 85 Q96 80 90 88 Q84 80 78 84z" fill="#fbfaf6"/>`;
+  s+=`<path d="M-20 230 Q80 150 200 190 T420 170 V260 H-20z" fill="#5f8a5a"/>`;
+  for(let r=0;r<3;r++)for(let i=0;i<9;i++){const x=10+i*48+(r%2)*24,y=200+r*22;s+=`<g transform="translate(${x} ${y})"><ellipse cx="0" cy="0" rx="16" ry="11" fill="#2f6b3f"/><circle cx="-5" cy="-2" r="2.4" fill="#c4202e"/><circle cx="4" cy="1" r="2.4" fill="#c4202e"/><circle cx="0" cy="-5" r="2.2" fill="#8f1622"/></g>`}
+  s+=`</svg>`;document.getElementById("roots-art").innerHTML=s+`<div class="mascot" style="position:absolute;right:6%;bottom:6%;width:34%"><img src="img2/roro-body.png" alt=""><img class="hat" src="img2/roro-hat.png" alt="" style="transform-origin:53.7% 26.2%"></div><div class="mascot" style="position:absolute;left:6%;bottom:4%;width:30%"><img src="img2/bing-body.png" alt=""><img class="hat" src="img2/bing-hat.png" alt="" style="transform-origin:43.4% 26.1%"></div>`;
+}
+flakes();rootsArt();baubles();render();document.getElementById('wa-general').insertAdjacentHTML('afterbegin',WA_ICON);
+</script>
+
+</body>
+</html>
